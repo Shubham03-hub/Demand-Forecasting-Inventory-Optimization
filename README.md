@@ -64,42 +64,31 @@ This solution helps businesses improve inventory management through predictive a
 
 ## Dashboard Preview
 
+## Dashboard Preview
+
 ### Inventory Optimization Dashboard
 
-<p align="center">
-  <img src="screenshot/demand_forecasting_optimization.png" width="900">
-</p>
+![Inventory Optimization Dashboard](./screenshot/demand_forecasting_optimization.png)
 
 ### Actual vs Predicted Demand
 
-<p align="center">
-  <img src="screenshot/actual_vs_predicted.png" width="700">
-</p>
+![Actual vs Predicted](./screenshot/actual_vs_predicted.png)
 
 ### Demand Trend Analysis
 
-<p align="center">
-  <img src="screenshot/demand_trend.png" width="700">
-</p>
+![Demand Trend](./screenshot/demand_trend.png)
 
 ### Forecast Error Distribution
 
-<p align="center">
-  <img src="screenshot/forecast_error_distribution.png" width="700">
-</p>
+![Forecast Error](./screenshot/forecast_error_distribution.png)
 
 ### Reorder Point Analysis
 
-<p align="center">
-  <img src="screenshot/reorder_point_analysis.png" width="700">
-</p>
+![Reorder Point](./screenshot/reorder_point_analysis.png)
 
 ### Safety Stock vs Forecast
 
-<p align="center">
-  <img src="screenshot/safety_stock_vs_forecast.png" width="700">
-</p>
-
+![Safety Stock](./screenshot/safety_stock_vs_forecast.png)
 ---
 
 ## Project Structure
