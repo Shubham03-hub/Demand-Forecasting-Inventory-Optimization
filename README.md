@@ -1,124 +1,100 @@
 # Demand Forecasting & Inventory Optimization
 
-A Machine Learning-powered inventory management solution that forecasts product demand, optimizes inventory levels, calculates safety stock, and recommends reorder points to improve supply chain efficiency.
+A Machine Learning-powered inventory optimization system that forecasts product demand, calculates safety stock levels, determines reorder points, and helps businesses reduce stockouts while improving inventory efficiency.
 
 ---
 
 ## Project Overview
 
-Efficient inventory management is critical for reducing stockouts, minimizing holding costs, and improving customer satisfaction.
+This project combines Demand Forecasting and Inventory Optimization techniques to support data-driven supply chain decisions.
 
-This project leverages Machine Learning and Inventory Optimization techniques to:
+### Key Objectives
 
-- Forecast future demand using historical sales data
-- Optimize inventory levels
-- Calculate Safety Stock
-- Determine Reorder Points
-- Analyze forecast accuracy
-- Provide visual insights through dashboards
+* Forecast future product demand using historical sales data
+* Optimize inventory planning
+* Calculate Safety Stock
+* Determine Reorder Points
+* Analyze forecasting accuracy
+* Visualize insights through an interactive dashboard
 
 ---
 
 ## Business Problem
 
-Organizations often struggle with:
+Organizations frequently face:
 
-- Overstocking inventory
-- Frequent stockouts
-- Inaccurate demand planning
-- Increased storage costs
-- Poor inventory turnover
+* Overstocking and excess inventory costs
+* Stockouts and lost sales opportunities
+* Inaccurate demand planning
+* Poor inventory turnover
+* Inefficient replenishment strategies
 
-This solution helps businesses make data-driven inventory decisions by combining demand forecasting and inventory optimization techniques.
+This solution helps businesses improve inventory management through predictive analytics and machine learning.
 
 ---
 
 ## Tech Stack
 
-### Programming & Analytics
-- Python
-- Pandas
-- NumPy
+### Programming & Data Analysis
+
+* Python
+* Pandas
+* NumPy
 
 ### Machine Learning
-- Scikit-Learn
-- XGBoost
+
+* Scikit-Learn
+* XGBoost
 
 ### Visualization
-- Matplotlib
-- Seaborn
-- Plotly
 
-### Dashboarding
-- Streamlit
+* Matplotlib
+* Seaborn
+* Plotly
+
+### Dashboard
+
+* Streamlit
 
 ### Experiment Tracking
-- MLflow
 
-### Model Persistence
-- Pickle
-
----
-
-##  Project Structure
-
-```text
-DEMAND-FORECASTING-INVENTORY-OPTIMIZATION
-│
-├── config/
-├── dashboards/
-│   ├── app.py
-│   ├── forecast.py
-│   └── inventory.py
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── logs/
-│
-├── models/
-│   ├── best_model.pkl
-│   └── xgboost_forecast.pkl
-│
-├── notebooks/
-│
-├── reports/
-│   └── forecast_output.csv
-│
-├── src/
-├── tests/
-│
-├── health_check.py
-├── main.py
-├── run_project.py
-├── requirements.txt
-└── README.md
-```
+* MLflow
 
 ---
 
 ## Dashboard Preview
 
-## Dashboard Preview
-
-### Main Dashboard
+### Inventory Optimization Dashboard
 
 <p align="center">
-  <img src="screenshot/deman_fForecasting_&_nventory_optimization.png" width="900">
+  <img src="screenshot/demand_forecasting_optimization.png" width="900">
 </p>
 
-### Forecast Analytics
-
-<p align="center">
-  <img src="screenshot/actual_vs_predicted.png" width="450">
-  <img src="screenshot/demand_trend.png" width="450">
-</p>
+### Actual vs Predicted Demand
 
 <p align="center">
-  <img src="screenshot/forecast_error_distribution.png" width="450">
-  <img src="screenshot/reorder_point_analysis.png" width="450">
+  <img src="screenshot/actual_vs_predicted.png" width="700">
 </p>
+
+### Demand Trend Analysis
+
+<p align="center">
+  <img src="screenshot/demand_trend.png" width="700">
+</p>
+
+### Forecast Error Distribution
+
+<p align="center">
+  <img src="screenshot/forecast_error_distribution.png" width="700">
+</p>
+
+### Reorder Point Analysis
+
+<p align="center">
+  <img src="screenshot/reorder_point_analysis.png" width="700">
+</p>
+
+### Safety Stock vs Forecast
 
 <p align="center">
   <img src="screenshot/safety_stock_vs_forecast.png" width="700">
@@ -126,92 +102,68 @@ DEMAND-FORECASTING-INVENTORY-OPTIMIZATION
 
 ---
 
-##  Key Features
-
-### Demand Forecasting
-- Historical demand analysis
-- Future demand prediction
-- Trend visualization
-- Forecast accuracy evaluation
-
-### Inventory Optimization
-- Safety stock calculation
-- Reorder point determination
-- Inventory risk analysis
-- Stock planning recommendations
-
-### Machine Learning
-- XGBoost forecasting model
-- Model evaluation
-- Forecast error analysis
-- Saved production-ready models
-
-### Monitoring
-- MLflow experiment tracking
-- Health checks
-- Logging support
-
----
-
-## Forecasting Workflow
-
-1. Load historical sales data
-2. Clean and preprocess data
-3. Train forecasting model
-4. Generate future demand predictions
-5. Evaluate model performance
-6. Calculate inventory metrics
-7. Visualize insights through dashboards
-
----
-
-## Inventory Optimization Metrics
-
-### Safety Stock
-
-Maintains a buffer against demand uncertainty.
-
-### Reorder Point
-
-Determines when new inventory should be ordered.
-
-### Forecast Accuracy
-
-Measures model performance and prediction quality.
-
-### Inventory Risk
-
-Identifies potential stockout scenarios.
-
----
-
-##  Machine Learning Model
-
-### Model Used
-- XGBoost Regressor
-
-### Model Artifacts
+## Project Structure
 
 ```text
-models/
-├── best_model.pkl
-└── xgboost_forecast.pkl
+Demand-Forecasting-Inventory-Optimization
+│
+├── dashboards/
+├── models/
+├── notebooks/
+├── reports/
+├── screenshot/
+├── src/
+├── requirements.txt
+├── run_project.py
+└── README.md
 ```
 
 ---
 
-##  Sample Insights
+## Features
 
-- Forecast future product demand
-- Identify demand trends
-- Reduce stockout risk
-- Improve inventory planning
-- Optimize reorder schedules
-- Support data-driven supply chain decisions
+### Demand Forecasting
+
+* Historical sales analysis
+* Future demand prediction
+* Forecast performance evaluation
+* Trend analysis
+
+### Inventory Optimization
+
+* Safety Stock Calculation
+* Reorder Point Calculation
+* Inventory Risk Analysis
+* Stock Planning Support
+
+### Monitoring
+
+* MLflow Tracking
+* Logging
+* Health Checks
 
 ---
 
-## ▶️ Run the Application
+## Workflow
+
+1. Load historical sales data
+2. Perform data preprocessing
+3. Engineer forecasting features
+4. Train XGBoost model
+5. Generate demand forecasts
+6. Evaluate model performance
+7. Calculate inventory metrics
+8. Visualize results through Streamlit dashboard
+
+---
+
+## Run the Application
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
 
 ### Launch Streamlit Dashboard
 
@@ -227,21 +179,19 @@ python run_project.py
 
 ---
 
-##  Future Enhancements
+## Future Enhancements
 
-- Real-time demand forecasting
-- Multi-product inventory planning
-- Automated replenishment recommendations
-- Cloud deployment
-- Interactive KPI dashboards
-- Advanced forecasting models (LSTM, Prophet)
+* Real-time demand forecasting
+* Multi-product inventory planning
+* Automated replenishment recommendations
+* Cloud deployment
+* Advanced forecasting models (LSTM, Prophet)
 
 ---
 
 ## Author
 
 **Shubham Panchal**
-- Data Analytics | Data Science 
-- AI | Machine Learning & Business Intelligence.
-LinkedIn: https://linkedin.com/in/shubham-panchal-a100282a8
-
+Data Analytics | Data Science | Machine Learning | Business Intelligence
+LinkedIn:
+https://linkedin.com/in/shubham-panchal-a100282a8
