@@ -1,6 +1,9 @@
 venv/
-data/raw/
-data/processed/
-mlflow.db
 __pycache__/
 *.pyc
+
+data/raw/
+data/processed/
+
+.ipynb_checkpoints/
+mlflow.db
