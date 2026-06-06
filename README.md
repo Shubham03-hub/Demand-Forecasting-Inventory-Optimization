@@ -64,8 +64,6 @@ This solution helps businesses improve inventory management through predictive a
 
 ## Dashboard Preview
 
-## Dashboard Preview
-
 ### Inventory Optimization Dashboard
 
 ![Inventory Optimization Dashboard](./screenshot/demand_forecasting_optimization.png)
@@ -130,9 +128,7 @@ Demand-Forecasting-Inventory-Optimization
 * MLflow Tracking
 * Logging
 * Health Checks
-
 ---
-
 ## Workflow
 
 1. Load historical sales data
