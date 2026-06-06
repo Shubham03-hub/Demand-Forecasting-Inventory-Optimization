@@ -100,29 +100,29 @@ DEMAND-FORECASTING-INVENTORY-OPTIMIZATION
 
 ## Dashboard Preview
 
-### Demand Forecasting & Inventory Optimization Dashboard
+## Dashboard Preview
 
-![Dashboard](screenshots/demand_forecasting_inventory_optimization.png)
+### Main Dashboard
 
-### Actual vs Predicted Demand
+<p align="center">
+  <img src="screenshot/deman_fForecasting_&_nventory_optimization.png" width="900">
+</p>
 
-![Actual vs Predicted](screenshots/actual_vs_predicted.png)
+### Forecast Analytics
 
-### Demand Trend Analysis
+<p align="center">
+  <img src="screenshot/actual_vs_predicted.png" width="450">
+  <img src="screenshot/demand_trend.png" width="450">
+</p>
 
-![Demand Trend](screenshots/demand_trend.png)
+<p align="center">
+  <img src="screenshot/forecast_error_distribution.png" width="450">
+  <img src="screenshot/reorder_point_analysis.png" width="450">
+</p>
 
-### Forecast Error Distribution
-
-![Forecast Error Distribution](screenshots/forecast_error_distribution.png)
-
-### Reorder Point Analysis
-
-![Reorder Point Analysis](screenshots/reorder_point_analysis.png)
-
-### Safety Stock vs Forecast
-
-![Safety Stock vs Forecast](screenshots/safety_stock_vs_forecast.png)
+<p align="center">
+  <img src="screenshot/safety_stock_vs_forecast.png" width="700">
+</p>
 
 ---
 
