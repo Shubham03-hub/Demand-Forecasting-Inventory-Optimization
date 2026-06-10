@@ -178,5 +178,6 @@ python run_project.py
 
 **Shubham Panchal**
 Data Analytics | Data Science | Machine Learning | Business Intelligence
+
 LinkedIn:
 https://linkedin.com/in/shubham-panchal-a100282a8
